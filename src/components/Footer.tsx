@@ -13,7 +13,7 @@ const Footer = () => {
               <span className="text-lg font-display font-extrabold text-foreground">Fayerr</span>
             </div>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              Full-service digital marketing agency that ignites brands and drives measurable results.
+              Fayerr — derived from the word fire. We carry a burning passion to help business owners grow, scale, and dominate their markets.
             </p>
             <div className="flex gap-3">
               {[Instagram, Twitter, Linkedin, Youtube].map((Icon, i) => (
