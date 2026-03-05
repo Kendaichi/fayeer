@@ -8,14 +8,14 @@ import {
 } from "lucide-react";
 
 const services = [
-  { icon: Megaphone, title: "Social Media Marketing", desc: "Build a magnetic social presence that attracts, engages, and converts your ideal audience across every major platform." },
-  { icon: Palette, title: "Branding & Identity", desc: "From logo to full brand system, we craft identities that are impossible to forget and impossible to ignore." },
-  { icon: Globe, title: "Website Design", desc: "High-performance websites engineered for conversion, built with stunning design and blazing-fast load times." },
-  { icon: Target, title: "Paid Advertising", desc: "Strategic ad campaigns on Google, Meta, TikTok and more — optimized daily for maximum ROI." },
-  { icon: Search, title: "SEO & Content", desc: "Dominate search results with data-driven SEO strategies and content that ranks, resonates, and converts." },
-  { icon: Users, title: "Lead Generation", desc: "Fill your pipeline with qualified leads using multi-channel funnels built for scale." },
-  { icon: Mail, title: "Email Marketing", desc: "Automated email sequences that nurture, convert, and retain — with open rates that defy industry averages." },
-  { icon: Bot, title: "AI Copywriting", desc: "Leverage cutting-edge AI tools combined with human creativity to produce content at scale without sacrificing quality." },
+  { icon: Megaphone, title: "Social Media Marketing", desc: "We build and manage social presences that do more than collect followers. Our content strategies are built around engagement, community, and conversion — turning your audience into advocates." },
+  { icon: Palette, title: "Branding & Identity", desc: "Your brand is more than a logo. We craft cohesive visual identities and brand voices that resonate deeply with your target audience and stand apart in crowded markets." },
+  { icon: Globe, title: "Website Design", desc: "We design and build conversion-optimized websites that balance stunning aesthetics with performance. Every page is intentional — built to guide visitors toward action." },
+  { icon: Target, title: "Paid Advertising", desc: "From Google Search to Meta and beyond, our paid media team runs data-driven campaigns laser-focused on ROI. We continuously test, optimize, and scale what works." },
+  { icon: Search, title: "SEO & Content", desc: "We build sustainable organic growth through technical SEO, strategic content, and authority building — so your brand ranks where it matters and attracts buyers, not just browsers." },
+  { icon: Users, title: "Lead Generation", desc: "We design multi-channel lead generation systems that fill your pipeline with high-intent, sales-ready prospects — not cold lists, but qualified opportunities ready to convert." },
+  { icon: Mail, title: "Email Marketing", desc: "From welcome sequences to re-engagement campaigns, our email strategies nurture leads through every stage of the funnel and keep your existing customers coming back." },
+  { icon: Bot, title: "AI Copywriting", desc: "We leverage AI-assisted content creation to produce high-quality, on-brand copy at scale — without sacrificing the nuance and voice that makes your brand distinctly yours." },
 ];
 
 const Services = () => {
@@ -29,12 +29,12 @@ const Services = () => {
         <div className="relative z-10 container mx-auto px-4 text-center">
           <span className="section-pill mb-6 inline-flex opacity-0 animate-fade-in" style={{ animationDelay: "0.1s" }}>🔥 WHAT WE DO</span>
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-display font-extrabold leading-[0.95] mb-6 opacity-0 animate-fade-in" style={{ animationDelay: "0.2s" }}>
-            Full-Stack Digital
+            Full-Stack Digital Marketing
             <br />
-            <span className="gradient-text">Marketing Services</span>
+            <span className="gradient-text">Services</span>
           </h1>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto opacity-0 animate-fade-in" style={{ animationDelay: "0.4s" }}>
-            Everything your brand needs to dominate digital — strategy, creative, and performance, all under one roof.
+            Everything you need to set your brand on fire — all under one roof. We combine strategy, creative, and technology to deliver marketing that actually moves the needle.
           </p>
         </div>
       </section>

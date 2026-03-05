@@ -24,7 +24,6 @@ const Contact = () => {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // Would integrate with backend
     alert("Thank you! We'll be in touch shortly. 🔥");
   };
 
@@ -40,10 +39,10 @@ const Contact = () => {
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-display font-extrabold leading-[0.95] mb-6 opacity-0 animate-fade-in" style={{ animationDelay: "0.2s" }}>
             Ready to Ignite
             <br />
-            <span className="gradient-text">Your Brand?</span>
+            <span className="gradient-text">Your Brand? 🔥</span>
           </h1>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto opacity-0 animate-fade-in" style={{ animationDelay: "0.4s" }}>
-            Drop us a line. We'll get back to you within 24 hours with a plan to set your brand on fire.
+            Fill out the form and one of our senior strategists will reach out within 24 hours to discuss how we can help you grow, scale, and dominate.
           </p>
         </div>
       </section>
@@ -64,8 +63,8 @@ const Contact = () => {
               <div className="space-y-6">
                 {[
                   { icon: Mail, label: "Email", value: "hello@fayerr.com" },
-                  { icon: Phone, label: "Phone", value: "+1 (555) 123-4567" },
-                  { icon: MapPin, label: "Address", value: "123 Ember Lane, Suite 400\nNew York, NY 10001" },
+                  { icon: Phone, label: "Phone", value: "+63 995 832 3192" },
+                  { icon: MapPin, label: "Address", value: "12F One Bonifacio High Street,\nBGC, Taguig City, Philippines" },
                 ].map((item) => (
                   <div key={item.label} className="flex gap-4 items-start">
                     <div className="w-10 h-10 rounded-xl bg-secondary flex items-center justify-center flex-shrink-0">

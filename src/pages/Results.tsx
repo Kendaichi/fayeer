@@ -3,45 +3,55 @@ import { Button } from "@/components/ui/button";
 import FireParticles from "@/components/FireParticles";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { Star, TrendingUp, BarChart3, Users } from "lucide-react";
+import { Star } from "lucide-react";
+
+const stats = [
+  { value: "500+", label: "Brands Ignited" },
+  { value: "$50M+", label: "Revenue Generated" },
+  { value: "98%", label: "Client Retention Rate" },
+  { value: "4.9★", label: "Average Client Rating" },
+];
 
 const caseStudies = [
   {
-    client: "TechFlow",
-    industry: "SaaS",
+    client: "NovaBuild Co.",
+    industry: "B2B SaaS",
+    challenge: "Low inbound pipeline, high reliance on outbound cold outreach",
+    whatWeDid: "Rebuilt their SEO architecture, launched a LinkedIn thought leadership campaign, and introduced a lead magnet funnel",
     results: [
-      { metric: "340%", label: "Engagement Increase" },
-      { metric: "2.5x", label: "Lead Volume" },
-      { metric: "180%", label: "Revenue Growth" },
+      { metric: "3x", label: "Inbound Leads in 6 Months" },
+      { metric: "40%", label: "Reduction in Cost Per Acquisition" },
+      { metric: "220%", label: "Increase in Organic Traffic" },
     ],
-    desc: "Transformed TechFlow's digital presence with a full-funnel strategy spanning paid social, SEO, and conversion rate optimization.",
   },
   {
-    client: "GreenEnergy Co",
-    industry: "Clean Energy",
+    client: "Lumière Skincare",
+    industry: "E-commerce / Beauty",
+    challenge: "Underperforming Meta ad account with rising CPMs and poor ROAS",
+    whatWeDid: "Full creative overhaul, audience restructure, and UGC-driven ad strategy",
     results: [
-      { metric: "$2.1M", label: "Pipeline Generated" },
-      { metric: "65%", label: "Cost Per Lead Reduction" },
-      { metric: "4.2x", label: "ROAS" },
+      { metric: "1.4x → 4.8x", label: "ROAS Improvement" },
+      { metric: "67%", label: "Decrease in Cost Per Purchase" },
+      { metric: "#1", label: "Best Revenue Month (Month 3)" },
     ],
-    desc: "Built and scaled a multi-channel acquisition engine that fueled GreenEnergy's Series B growth trajectory.",
   },
   {
-    client: "Luxe Fashion",
-    industry: "E-Commerce",
+    client: "Stackr Labs",
+    industry: "Fintech Startup",
+    challenge: "Zero brand presence, no content strategy, launching into a competitive space",
+    whatWeDid: "Built brand identity from scratch, launched SEO + paid strategy simultaneously, created a full content engine",
     results: [
-      { metric: "520%", label: "Social Growth" },
-      { metric: "3.8x", label: "Return on Ad Spend" },
-      { metric: "210%", label: "Online Sales" },
+      { metric: "18K", label: "Monthly Visitors in 9 Months" },
+      { metric: "3", label: "Industry Publications Featured" },
+      { metric: "$1.2M", label: "Attributed Pipeline" },
     ],
-    desc: "Repositioned Luxe Fashion's brand identity and launched performance campaigns that shattered revenue targets.",
   },
 ];
 
 const testimonials = [
-  { name: "Sarah Chen", role: "CMO, TechFlow", quote: "Fayerr didn't just meet our goals — they obliterated them. Our board was stunned by the Q3 results." },
-  { name: "Marcus Johnson", role: "Founder, GreenEnergy Co", quote: "The ROI speaks for itself. Fayerr is the only agency I've worked with that truly operates like a partner." },
-  { name: "Emily Rodriguez", role: "Director, Luxe Fashion", quote: "From strategy to execution, Fayerr is in a league of their own. Our brand has never looked or performed better." },
+  { name: "James Whitfield", role: "CEO, NovaBuild Co.", quote: "Fayerr completely transformed how we approach digital marketing. Within six months, our inbound leads tripled and our cost per acquisition dropped by 40%. They don't just deliver — they overdeliver." },
+  { name: "Sophia Reyes", role: "Founder, Lumière Skincare", quote: "We'd worked with two other agencies before Fayerr and were ready to give up on paid ads entirely. They turned our Meta campaigns around in 90 days and we hit our best revenue month ever. Remarkable team." },
+  { name: "Daniel Park", role: "Director of Growth, Stackr Labs", quote: "What sets Fayerr apart is the transparency. We always know exactly where our budget is going and what it's returning. Our ROAS has gone from 1.8x to 5.4x in under a year. That speaks for itself." },
 ];
 
 const Results = () => {
@@ -53,15 +63,29 @@ const Results = () => {
       <section className="relative pt-32 pb-20 overflow-hidden">
         <FireParticles />
         <div className="relative z-10 container mx-auto px-4 text-center">
-          <span className="section-pill mb-6 inline-flex opacity-0 animate-fade-in" style={{ animationDelay: "0.1s" }}>🔥 CASE STUDIES</span>
+          <span className="section-pill mb-6 inline-flex opacity-0 animate-fade-in" style={{ animationDelay: "0.1s" }}>🔥 OUR RESULTS</span>
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-display font-extrabold leading-[0.95] mb-6 opacity-0 animate-fade-in" style={{ animationDelay: "0.2s" }}>
-            Results That
+            Numbers That
             <br />
-            <span className="gradient-text">Speak Volumes</span>
+            <span className="gradient-text">Don't Lie</span>
           </h1>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto opacity-0 animate-fade-in" style={{ animationDelay: "0.4s" }}>
-            We don't just promise results — we prove them. Here's the fire we've brought to our clients.
+            We measure our success by one thing — yours. Here's what happens when strategy meets execution.
           </p>
+        </div>
+      </section>
+
+      {/* Stats */}
+      <section className="py-20 border-y border-border">
+        <div className="container mx-auto px-4">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+            {stats.map((stat) => (
+              <div key={stat.label} className="text-center">
+                <div className="text-3xl md:text-4xl font-display font-extrabold gradient-text mb-2">{stat.value}</div>
+                <div className="text-sm text-muted-foreground">{stat.label}</div>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -74,7 +98,8 @@ const Results = () => {
                 <div className="flex-1">
                   <div className="text-xs font-semibold text-primary uppercase tracking-widest mb-2">{study.industry}</div>
                   <h3 className="text-2xl md:text-3xl font-display font-extrabold text-foreground mb-4">{study.client}</h3>
-                  <p className="text-muted-foreground leading-relaxed">{study.desc}</p>
+                  <p className="text-muted-foreground leading-relaxed mb-2"><span className="text-foreground font-semibold">Challenge:</span> {study.challenge}</p>
+                  <p className="text-muted-foreground leading-relaxed"><span className="text-foreground font-semibold">What We Did:</span> {study.whatWeDid}</p>
                 </div>
                 <div className="grid grid-cols-3 gap-6 md:min-w-[340px]">
                   {study.results.map((r) => (
@@ -110,7 +135,7 @@ const Results = () => {
                 </div>
                 <p className="text-foreground mb-6 leading-relaxed">"{t.quote}"</p>
                 <div>
-                  <div className="font-semibold text-foreground">{t.name}</div>
+                  <div className="font-semibold text-foreground">— {t.name}</div>
                   <div className="text-sm text-muted-foreground">{t.role}</div>
                 </div>
               </div>

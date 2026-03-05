@@ -16,16 +16,16 @@ const stats = [
 ];
 
 const services = [
-  { icon: Megaphone, title: "Social Media Marketing", desc: "Dominate every feed with scroll-stopping content." },
-  { icon: Palette, title: "Branding & Identity", desc: "Craft a brand that burns into memory." },
-  { icon: Globe, title: "Website Design", desc: "High-converting sites that look incredible." },
-  { icon: Target, title: "Paid Advertising", desc: "Maximize ROI across every ad platform." },
+  { icon: Megaphone, title: "Social Media Marketing", desc: "Content strategies built around engagement, community, and conversion." },
+  { icon: Palette, title: "Branding & Identity", desc: "Cohesive visual identities that resonate and stand apart." },
+  { icon: Globe, title: "Website Design", desc: "Conversion-optimized sites that balance aesthetics with performance." },
+  { icon: Target, title: "Paid Advertising", desc: "Data-driven campaigns laser-focused on ROI across every platform." },
 ];
 
 const testimonials = [
-  { name: "Sarah Chen", role: "CMO, TechFlow", quote: "Fayerr transformed our digital presence. Our engagement increased by 340% in just three months." },
-  { name: "Marcus Johnson", role: "Founder, GreenEnergy Co", quote: "The ROI we've seen with Fayerr is unmatched. They truly understand how to ignite growth." },
-  { name: "Emily Rodriguez", role: "Director, Luxe Fashion", quote: "Working with Fayerr feels like having a world-class team in-house. Absolutely phenomenal results." },
+  { name: "James Whitfield", role: "CEO, NovaBuild Co.", quote: "Fayerr completely transformed how we approach digital marketing. Within six months, our inbound leads tripled and our cost per acquisition dropped by 40%. They don't just deliver — they overdeliver." },
+  { name: "Sophia Reyes", role: "Founder, Lumière Skincare", quote: "We'd worked with two other agencies before Fayerr and were ready to give up on paid ads entirely. They turned our Meta campaigns around in 90 days and we hit our best revenue month ever. Remarkable team." },
+  { name: "Daniel Park", role: "Director of Growth, Stackr Labs", quote: "What sets Fayerr apart is the transparency. We always know exactly where our budget is going and what it's returning. Our ROAS has gone from 1.8x to 5.4x in under a year. That speaks for itself." },
 ];
 
 const Index = () => {
@@ -39,7 +39,7 @@ const Index = () => {
         <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-background z-[1]" />
         <div className="relative z-10 container mx-auto px-4 text-center">
           <div className="opacity-0 animate-fade-in" style={{ animationDelay: "0.1s" }}>
-            <span className="section-pill mb-6 inline-flex">🔥 FULL-SERVICE DIGITAL MARKETING</span>
+            <span className="section-pill mb-6 inline-flex">🔥 Fueled by Passion. Driven by Results.</span>
           </div>
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-display font-extrabold leading-[0.95] mb-6 opacity-0 animate-fade-in" style={{ animationDelay: "0.2s" }}>
             We Ignite Brands
@@ -47,14 +47,14 @@ const Index = () => {
             <span className="gradient-text">That Burn Bright</span>
           </h1>
           <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-10 opacity-0 animate-fade-in" style={{ animationDelay: "0.4s" }}>
-            We're a full-service digital marketing agency that turns brands into unstoppable forces. Strategy, creative, and performance — all fueled by fire.
+            From startups finding their footing to established brands ready to scale — we bring the strategy, creativity, and execution to help you dominate your market. No fluff. Just results.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center opacity-0 animate-fade-in" style={{ animationDelay: "0.6s" }}>
             <Link to="/contact">
-              <Button variant="fire" size="lg">Ignite My Brand</Button>
+              <Button variant="fire" size="lg">Ignite My Brand →</Button>
             </Link>
             <Link to="/services">
-              <Button variant="outline-fire" size="lg">Our Services</Button>
+              <Button variant="outline-fire" size="lg">🔥 Our Services</Button>
             </Link>
           </div>
         </div>
@@ -80,9 +80,10 @@ const Index = () => {
           <div className="text-center mb-16">
             <span className="section-pill mb-4 inline-flex">🔥 WHAT WE DO</span>
             <h2 className="text-3xl md:text-5xl font-display font-extrabold mt-4">
-              Services That
-              <span className="gradient-text"> Set You Apart</span>
+              Everything Your Brand Needs,
+              <span className="gradient-text"> Under One Roof</span>
             </h2>
+            <p className="text-muted-foreground mt-4 max-w-2xl mx-auto">From visibility to conversions, we cover every touchpoint of your digital presence with precision and purpose.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {services.map((s) => (
@@ -109,22 +110,19 @@ const Index = () => {
           <div className="text-center mb-16">
             <span className="section-pill mb-4 inline-flex">🔥 WHY FAYERR</span>
             <h2 className="text-3xl md:text-5xl font-display font-extrabold mt-4">
-              Built to
-              <span className="gradient-text"> Outperform</span>
+              We Don't Just Run Campaigns.
+              <span className="gradient-text"> We Build Momentum.</span>
             </h2>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {[
-              { icon: Zap, title: "Lightning Fast Execution", desc: "We move fast without sacrificing quality. Your campaigns launch in days, not months." },
-              { icon: TrendingUp, title: "ROI Obsessed", desc: "Every dollar you invest is tracked, optimized, and multiplied." },
-              { icon: Shield, title: "Full Transparency", desc: "Real-time dashboards, weekly reports, and zero surprises." },
-            ].map((item) => (
-              <div key={item.title} className="card-fire p-8 text-center">
-                <item.icon className="w-12 h-12 text-primary mx-auto mb-4" />
-                <h3 className="font-display font-bold text-foreground mb-3 text-lg">{item.title}</h3>
-                <p className="text-sm text-muted-foreground">{item.desc}</p>
-              </div>
-            ))}
+          <p className="text-muted-foreground text-center max-w-3xl mx-auto mb-10 text-lg leading-relaxed">
+            Most agencies hand you a report and call it results. We obsess over your growth metrics, iterate relentlessly, and treat your brand like it's our own. When you win, we win.
+          </p>
+          <div className="text-center">
+            <Link to="/about">
+              <Button variant="outline-fire" size="lg">
+                Learn More About Us <ArrowRight className="w-4 h-4 ml-1" />
+              </Button>
+            </Link>
           </div>
         </div>
       </section>
@@ -135,8 +133,8 @@ const Index = () => {
           <div className="text-center mb-16">
             <span className="section-pill mb-4 inline-flex">🔥 TESTIMONIALS</span>
             <h2 className="text-3xl md:text-5xl font-display font-extrabold mt-4">
-              What Our Clients
-              <span className="gradient-text"> Say</span>
+              Clients Who Feel
+              <span className="gradient-text"> The Fire 🔥</span>
             </h2>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -149,7 +147,7 @@ const Index = () => {
                 </div>
                 <p className="text-foreground mb-6 leading-relaxed">"{t.quote}"</p>
                 <div>
-                  <div className="font-semibold text-foreground">{t.name}</div>
+                  <div className="font-semibold text-foreground">— {t.name}</div>
                   <div className="text-sm text-muted-foreground">{t.role}</div>
                 </div>
               </div>
@@ -165,14 +163,14 @@ const Index = () => {
             <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-transparent to-ember/10" />
             <div className="relative z-10">
               <h2 className="text-3xl md:text-5xl font-display font-extrabold mb-4">
-                Ready to
-                <span className="gradient-text"> Ignite?</span>
+                Ready to Stop
+                <span className="gradient-text"> Blending In?</span>
               </h2>
               <p className="text-muted-foreground max-w-xl mx-auto mb-8">
-                Let's build something extraordinary together. Your brand deserves to burn bright.
+                Let's build a brand that people remember — and a pipeline that never runs dry.
               </p>
               <Link to="/contact">
-                <Button variant="fire" size="lg">Ignite My Brand</Button>
+                <Button variant="fire" size="lg">Start the Conversation →</Button>
               </Link>
             </div>
           </div>
