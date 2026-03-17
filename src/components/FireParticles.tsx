@@ -23,15 +23,15 @@ const FireParticles = () => {
     window.addEventListener("resize", resize);
 
     const spawn = () => {
-      if (particles.length < 60) {
+      if (particles.length < 90) {
         const maxLife = 120 + Math.random() * 120;
         particles.push({
           x: Math.random() * canvas.width,
           y: canvas.height + 10,
-          size: 1 + Math.random() * 3,
+          size: 2.5 + Math.random() * 4,
           speedY: -(0.5 + Math.random() * 1.5),
           speedX: (Math.random() - 0.5) * 0.5,
-          opacity: 0.6 + Math.random() * 0.4,
+          opacity: 0.85 + Math.random() * 0.15,
           hue: 15 + Math.random() * 30,
           life: 0,
           maxLife,
